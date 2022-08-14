@@ -6,3 +6,5 @@ https://www.suncalc.org/#/42.9936,27.6979,10/2022.12.22/13:36/1/0
 https://contourmapcreator.urgr8.ch/
 
 Google Earth Pro - download for windows
+
+http://www.human20project.com/tutorial-08-research-tools-for-permaculture-design.html
