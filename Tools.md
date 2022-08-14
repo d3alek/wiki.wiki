@@ -1,0 +1,6 @@
+Incscape tutorials
+https://permies.com/t/35897/Tutorials-permaculture-design-free-software
+
+https://www.suncalc.org/#/42.9936,27.6979,10/2022.12.22/13:36/1/0
+
+https://contourmapcreator.urgr8.ch/
