@@ -8,3 +8,10 @@ https://contourmapcreator.urgr8.ch/
 Google Earth Pro - download for windows
 
 http://www.human20project.com/tutorial-08-research-tools-for-permaculture-design.html
+
+
+
+More tools from comments:
+http://disq.us/p/2qdxupb
+
+
