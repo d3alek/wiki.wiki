@@ -8,7 +8,7 @@ https://contourmapcreator.urgr8.ch/
 Google Earth Pro - download for windows
 
 http://www.human20project.com/tutorial-08-research-tools-for-permaculture-design.html
-
+https://upload.wikimedia.org/wikipedia/commons/d/d5/K%C3%B6ppen-Geiger_Climate_Classification_Map.png
 
 
 More tools from comments:
