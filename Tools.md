@@ -22,3 +22,5 @@ Dr. Duke's Phytochemical and Ethnobotanical Databases - https://phytochem.nal.us
 
 
 Detailed guide on building dams - https://www.fao.org/3/i1531e/i1531e.pdf
+
+Slope calculator - https://www.inchcalculator.com/rise-run-degrees-calculator/
