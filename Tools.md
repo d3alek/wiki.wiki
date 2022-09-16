@@ -20,3 +20,5 @@ Wind current view - https://earth.nullschool.net
 
 Dr. Duke's Phytochemical and Ethnobotanical Databases - https://phytochem.nal.usda.gov/phytochem) https://phytochem.nal.usda.gov/phytochem/plants/show/7?qlookup=&offset=0&max=20&et=&fbclid=IwAR2omdy1mUi1wuO_rV8z0fm5T6VOki4Kb33N8ti0P_gIa7AIXtVfHYy3Z_M
 
+
+Detailed guide on building dams - https://www.fao.org/3/i1531e/i1531e.pdf
