@@ -24,5 +24,11 @@ Dr. Duke's Phytochemical and Ethnobotanical Databases - https://phytochem.nal.us
 Detailed guide on building dams - https://www.fao.org/3/i1531e/i1531e.pdf
 
 Slope calculator - https://www.inchcalculator.com/rise-run-degrees-calculator/
+
 https://www.1728.org/gradient.htm
+
 https://www.omnicalculator.com/construction/elevation-grade
+
+https://www.archtoolbox.com/calculating-slope/#:~:text=Calculating%20the%20Slope%20Percentage&text=Convert%20the%20rise%20and%20run,100%20%3D%20an%208.3%25%20slope
+
+
