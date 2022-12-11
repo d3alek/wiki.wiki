@@ -31,4 +31,5 @@ https://www.omnicalculator.com/construction/elevation-grade
 
 https://www.archtoolbox.com/calculating-slope/#:~:text=Calculating%20the%20Slope%20Percentage&text=Convert%20the%20rise%20and%20run,100%20%3D%20an%208.3%25%20slope
 
+https://sci-hub.se/
 
