@@ -10,4 +10,5 @@ combining corn, wheat, millet, and flax or [sunflower seeds](https://learnpoultr
 
 https://learnpoultry.com/grains-chickens/
 https://www.scribd.com/document/15689516/Small-Scale-Grain-Raising-by-Gene-Logsdon-Book-Preview
-
+https://thehomesteadinghippy.com/top-10-plants-to-grow-for-chicken-feed/
+https://thegrownetwork.com/grow-chicken-feed/
